@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Доклады — Андрей Ерошкин</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #f5f3ee; color: #10262a; font: 18px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif }
+    main { width: min(1120px, 90%); margin: auto }
+    header { display: flex; justify-content: space-between; padding: 28px 0; border-bottom: 1px solid #bdc9c4; font-weight: 600 }
+    a { color: inherit; text-underline-offset: 4px }
+    h1 { font-size: clamp(50px, 7vw, 86px); letter-spacing: -.055em; margin: .6em 0 .45em; line-height: 1.1 }
+    article { display:grid; grid-template-columns: 1fr 1fr; gap: 5%; align-items:center; margin-bottom:64px }
+    .cover { background:#10262a; padding: 9% 6%; border-radius: 18px; display:block }
+    img { display:block; width:100%; border-radius:6px }
+    h2 { font-size:clamp(30px,3.2vw,44px); letter-spacing:-.04em; line-height:1.1; margin:16px 0 }
+    p { margin:0 0 24px; color:#415859 }
+    small { color:#086762; font-weight:600 }
+    .open { background:#086762; color:white; padding:12px 20px; display:inline-block; border-radius:8px; text-decoration:none; font-weight:600; margin-right:16px }
+    .open:hover { background:#10262a }
+    .download { white-space:nowrap; font-size:16px; display:inline-block; margin:12px 0 }
+    @media(max-width:760px) { article { grid-template-columns:1fr; gap:22px } header { font-size:16px } }
+  </style>
+</head>
+<body>
+<main>
+  <header><span>Андрей Ерошкин</span><a href="https://github.com/andreroshkin/talks">GitHub ↗</a></header>
+  <h1>Доклады</h1>
+  <article>
+    <a class="cover" href="./dms/" aria-label="Открыть доклад о ДМС"><img src="dms/assets/storybook.jpg" alt="Экран записи к врачу в Storybook"></a>
+    <div>
+      <small>18 декабря 2026 · 15 минут · 17 слайдов</small>
+      <h2>Как я собрал кабинет ДМС за 11 недель с ИИ-агентами</h2>
+      <p>На примере записи к врачу показываю, как ставил задачи агентам, собирал интерфейс по макетам и проверял весь путь пользователя в Playwright.</p>
+      <a class="open" href="./dms/">Смотреть слайды →</a>
+      <a class="download" href="dms.html" download>Скачать HTML</a>
+    </div>
+  </article>
+</main>
+</body>
+</html>
